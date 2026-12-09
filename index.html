@@ -2,44 +2,115 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>PokeWar | Battle Stadium</title>
+
     <link rel="stylesheet" href="css/main.css">
     <script defer type="text/javascript" src="js/main.js"></script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>PokeWar</title>
 </head>
 <body>
     
-    <div class='circle'></div>
-    <header>POKeWAR</header>
-    <h2 id='steps'>HIT  PLAY</h2>
-    <h2 id='whowins'></h2>
+    <!-- Game Header -->
+    <header class="game-header">
+        <h1 class="game-title">POKÉ<span>WAR</span>>
+        <p class="subtitle">Battle Stadium</p>
+    </header>
 
-    <button id="start">PLAY</button>
-    <button id="draw">I Choose you!</button>
-    <button id="replay">Play Again</button>
-    </section>
-        
-        <div class="left">
+    <main class="game-container">
+
+        <!--Scoreboard-->
+        <section class="scoreboard">
             
-                <h1 id="playerhead">You<img id='backofcard1' src="images/backofpokemoncard.jpg" alt="hello"></h1>
-                <div class="PcardImage"></div>
-                <h6 id='PlayerDeckCount'>Deck Count:</h6> 
-                <p id='playerScore'></p>
+            <div class="player-stats">
+                <h2>You</h2>
+                <p id="playerScore">Total Cards Won: 0</p>
+                <p id="playerDeckCount">Deck Count: 0</p>
             </div>
-        
-        <div class="right">
-                <div class='ashFace'></div>
-                <h1 id="comphead">Ash Ketchum<img id='backofcard2' src="images/backofpokemoncard.jpg" alt="hello"></h1>
-                <div class="CcardImage"></div>
-                <h6 id='CompDeckCount'>Deck Count:</h6>
-                <p id='compScore'></p> 
-                   
+
+            <div class ="scoreboard-center">
+                <span>POKÉMON BATTLE</span>
+                <h2>VS</h2>
+            </div>
+
+            <div class="computer-stats">
+                <h2>Ash Ketchum</h2>
+                <p id="compScore">Total Cards Won: 0</p>
+                <p id="compDeckCount">Deck Count: 0</p>
+            </div>
+
+        </section>
+
+        <!--Stadium-->
+        <section class="stadium">
+
+            <!--Spectator Stands-->
+            <div class="spectator-stands"></div>
+
+            <!--Battlefield-->
+            <div class="battlefield"></div>
+
+                <div class="field-markings"></div>
+
+                <!--Player Side-->
+                <div class="left">
+
+                    <div class="deck" id="playerhead">
+                        <img id="backofcard1"
+                             src="images/backofpokemoncard.jpg" 
+                             alt="Player Deck">
+                    </div>
+
+                    <div class="battle-platform">
+                        <div class="PcardImage"></div>
+                    </div>
+
+                </div>
+
+                <!--Center Pokeball-->
+                <div class="field-center">
+                    <img class="pokeball" 
+                         src="images/pokeball.png" 
+                         alt="">
+                </div>
+
+                <!--Computer Side-->
+                <div class="right">
+
+                    <div class="battle-platform">
+                        <div class="CcardImage"></div>
+                    </div>
+
+                    <div class="deck" id="comphead">
+                        <img id="backofcard2"
+                             src="images/backofpokemoncard.jpg" 
+                             alt="Opponent Deck">
+                    </div>
+
+                </div>
 
             </div>
+
         </section>
-        <footer><img class='pokeball' src="images/pokeball.png" alt="center">
-            <!-- <div class='ashFace'></div> -->
-        </footer>
+
+        <!--Battle Messages-->
+        <section class="battle-status" aria-live="polite">
+            <h2 id="steps">HIT PLAY</h2>
+            <h2 id="whowins"></h2>
+        </section>
+        
+        <!--Game Controls-->
+        <section class="game-controls">
+            <button id="start">Start Battle</button>
+            <button id="draw">I Choose you!</button>
+            <button id="replay">Play Again</button>
+        </section>
+
+    </main>
+
+    <footer class="game-footer">
+        <p>PokeWar V2.0 | Fan-Made Pokémon Battle Game</p>
+    </footer>
+    
 </body>
 </html>
